@@ -1178,3 +1178,4 @@ perlin
 wav
 swapable
 pdf
+tesselator
