@@ -88,6 +88,9 @@ tandem.setup({
 			return vim.fn.getcwd() .. "/.crypt"
 		end,
 	}),
+	diagnostics = {
+		ignore = { "proof" },
+	},
 })
 
 local map = utils.map
@@ -328,5 +331,12 @@ for _, v in ipairs({ "stdout", "stderr" }) do
 		end,
 	})
 end
+
+vim.api.nvim_create_autocmd("User", {
+	pattern = "TandemSuggestionsEmptied",
+	callback = function()
+		tandem.review.set(false)
+	end,
+})
 
 return M
