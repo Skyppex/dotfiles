@@ -259,7 +259,7 @@ export alias mem = memory
 export alias clients = redis INFO clients
 export alias replication = redis INFO replication
 
-export def type [] {
+export def tp [] {
     let selection = find --multi
 
     if ($selection | is-empty) {

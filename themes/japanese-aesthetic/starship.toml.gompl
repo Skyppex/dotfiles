@@ -75,9 +75,9 @@ format = "[ $path ]($style)"
 # "Important 󰈙 " = " 󰈙 "
 
 [vcs]
-order = ["jujutsu", "git"]
-jujutsu_modules="$jujutsu_closest_bookmarks$jujutsu_state$jujutsu_status"
-git_modules="$git_branch$git_status"
+order = ["jj", "git"]
+jj_modules = "$jj_bookmark$jj_status"
+git_modules = "$git_branch$git_status"
 
 # VCS Branch
 [git_branch]
@@ -101,45 +101,22 @@ disabled = false
 style = "fg:{{ $colors.background1 }} bg:prev_bg"
 format = '[ $all_status$ahead_behind]($style)'
 
-[jujutsu_bookmark]
+[jj_bookmark]
 disabled = false
 symbol = " "
 style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[$symbol$bookmarks]($style)'
+format = '[$symbol$bookmark]($style)'
 
-[jujutsu_change]
-disabled = false
-style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[ $symbol$change_id]($style)'
-
-[jujutsu_closest_bookmarks]
-disabled = false
-symbol = " "
-style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[$symbol$bookmarks ]($style)'
-
-[jujutsu_commit]
-disabled = false
-style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[ $symbol$commit]($style)'
-
-[jujutsu_state]
+[jj_status]
 disabled = false
 style = "fg:{{ $colors.background1 }} bg:prev_bg"
 conflicted = " "
-conflicted_style = "fg:{{ $colors.background1 }} bg:prev_bg"
-divergent = "󰓁 "
-divergent_style = "fg:{{ $colors.background1 }} bg:prev_bg"
 hidden = "󰘓 "
-hidden_style = "fg:{{ $colors.background1 }} bg:prev_bg"
 immutable = " "
-immutable_style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[$conflicted]($conflicted_style)[$divergent]($divergent_style)[$hidden]($hidden_style)[$immutable]($immutable_style)[ ]($style)'
-
-[jujutsu_status]
-disabled = false
-style = "fg:{{ $colors.background1 }} bg:prev_bg"
-format = '[$all_status]($style)'
+copied = "+"
+modified = "!"
+description_empty = ""
+format = '[ $all]($style)'
 
 [character]
 success_symbol = "[](fg:{{ $colors.primary }})"

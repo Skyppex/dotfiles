@@ -188,10 +188,18 @@ $nushell | to text | save -f $nu_colors_path
 let chezmoi_lua_path = ($env.CHEZMOI_PATH | path join "nushell")
 hook --force --relative --source $nu_colors_path --destination ($chezmoi_lua_path | path join "colors.nu")
 
+print -e 1
 # setup starship
 let template = ($env.CHEZMOI_PATH | path join "themes/japanese-aesthetic/starship.toml.gompl")
+print -e 2
 let out = ($env.CONFIG_PATH | path join "starship.toml")
+print -e 3
+print -e $template
+print -e $out
+print -e $variant_data
+print -e $variant_file
 [{ name: vars, url: $variant_file }] | gompl $template $out
+print -e 4
 
 # setup btop
 let template = ($env.CHEZMOI_PATH | path join "themes/japanese-aesthetic/btop.theme.gompl")

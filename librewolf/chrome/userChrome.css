@@ -1,0 +1,715 @@
+/* Theme variables are kept here so this file works on its own. */
+:root {
+  --primary: #fbf1c7;
+  --secondary: #ebdbb2;
+  --tertiary: #d5c4a1;
+  --quaternary: #bdae93;
+  --background0: #32302f;
+  --background1: #3c3836;
+  --background2: #504945;
+  --background3: #665c54;
+  --pink50: #d3869b;
+  --red50: #c14a4a;
+  --orange50: #e5915a;
+  --yellow50: #d8a657;
+  --green50: #66ba83;
+  --cyan50: #83a598;
+  --blue50: #4786ab;
+  --purple50: #b16286;
+  --font-primary: "The Last Shuriken";
+  --border-outer-radius: 0;
+  --border-inner-radius: 0;
+}
+
+:root {
+  --toolbarbutton-icon-fill: var(--primary) !important;
+  --lwt-text-color: var(--quaternary) !important;
+  --toolbar-field-color: var(--quaternary) !important;
+  --tab-selected-textcolor: var(--primary) !important;
+  --toolbox-textcolor-inactive: var(--quaternary) !important;
+  --toolbox-textcolor: var(--quaternary) !important;
+  --toolbox-color: var(--quaternary) !important;
+  --toolbar-field-focus-color: var(--quaternary) !important;
+  --toolbar-color: var(--quaternary) !important;
+  --newtab-text-primary-color: var(--quaternary) !important;
+  --arrowpanel-color: var(--quaternary) !important;
+  --arrowpanel-background: var(--background2) !important;
+  --sidebar-text-color: var(--quaternary) !important;
+  --lwt-sidebar-text-color: var(--quaternary) !important;
+  --lwt-sidebar-background-color: var(--background0) !important;
+  --toolbar-bgcolor: var(--background3) !important;
+  --newtab-background-color: var(--background2) !important;
+  --toolbox-bgcolor-inactive: var(--background1) !important;
+  --lwt-accent-color: var(--background1) !important;
+  --lwt-background-tabbar-color: var(--background1) !important;
+  --toolbar-field-background-color: var(--background2) !important;
+  --toolbar-field-focus-background-color: var(--background3) !important;
+  --toolbar-field-border-color: var(--background3) !important;
+  --toolbar-field-focus-border-color: var(--primary) !important;
+  --toolbar-field-border-radius: var(--border-outer-radius) !important;
+  --button-bgcolor: var(--background2) !important;
+  --button-hover-bgcolor: var(--background3) !important;
+  --button-active-bgcolor: var(--primary) !important;
+  --panel-background: var(--background2) !important;
+  --panel-color: var(--quaternary) !important;
+  --arrowpanel-border-color: var(--primary) !important;
+  --urlbar-box-bgcolor: var(--background1) !important;
+  --urlbarView-hover-background: var(--background3) !important;
+  --urlbarView-highlight-background: var(--background3) !important;
+  --urlbarView-highlight-color: var(--primary) !important;
+  --urlbarView-separator-color: var(--background3) !important;
+  --urlbarView-action-color: var(--quaternary) !important;
+  --urlbar-popup-action-color: var(--primary) !important;
+  --urlbar-border-radius: var(--border-outer-radius) !important;
+  --urlbarview-border-radius: var(--border-outer-radius) !important;
+  --urlbar-inner-border-radius: var(--border-inner-radius) !important;
+  --lwt-toolbar-field-background-color: var(--background2) !important;
+  --lwt-toolbar-field-focus: var(--background3) !important;
+  --lwt-toolbar-field-border-color: var(--background3) !important;
+  --lwt-toolbar-field-focus-border-color: var(--primary) !important;
+  --urlbar-separator-color: var(--background3) !important;
+  --toolbar-field-border-radius: var(--border-outer-radius) !important;
+}
+
+/* Sidebery replaces Firefox's native tab bar and sidebar header. */
+#TabsToolbar {
+  visibility: collapse !important;
+}
+
+#sidebar-header,
+#sidebar-header > #sidebar-title,
+#sidebar-header > #sidebar-close {
+  display: none !important;
+  visibility: collapse !important;
+}
+
+#sidebar-header {
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+}
+
+/* LibreWolf/Firefox's revamped sidebar header. */
+#sidebar-panel-header {
+  display: none !important;
+  visibility: collapse !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Main browser surfaces. */
+#main-window,
+#navigator-toolbox,
+#nav-bar,
+#PersonalToolbar,
+#TabsToolbar,
+#browser,
+#sidebar-box,
+#sidebar,
+#sidebar-panel {
+  background-color: var(--background1) !important;
+  color: var(--quaternary) !important;
+}
+
+#nav-bar,
+#PersonalToolbar {
+  border-color: var(--background3) !important;
+}
+
+/* Apply the configured theme radii throughout the browser chrome. */
+#urlbar,
+#urlbar-background,
+#searchbar,
+.searchbar-textbox,
+.urlbarView,
+#sidebar-box,
+#sidebar,
+#sidebar-panel,
+.panel-arrowcontent,
+menupopup,
+.tabbrowser-tab .tab-background,
+toolbarbutton {
+  border-radius: var(--border-outer-radius) !important;
+}
+
+#urlbar-input-container,
+.urlbarView-row,
+.urlbarView-row-inner,
+.toolbarbutton-icon,
+.toolbarbutton-badge-stack {
+  border-radius: var(--border-inner-radius) !important;
+}
+
+/* URL/search fields and their autocomplete panel. */
+#urlbar,
+#urlbar-container,
+#urlbar-input-container,
+#urlbar-background,
+#searchbar,
+.searchbar-textbox {
+  --toolbar-field-border-radius: var(--border-outer-radius) !important;
+  background-color: var(--background2) !important;
+  background-image: none !important;
+  color: var(--primary) !important;
+  border-color: var(--background3) !important;
+  border-radius: var(--border-outer-radius) !important;
+  box-shadow: none !important;
+  outline: none !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+#urlbar-input-container {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  border-radius: var(--border-inner-radius) !important;
+}
+
+#urlbar-background::before,
+#urlbar-background::after,
+#urlbar-input-container::before,
+#urlbar-input-container::after {
+  background: inherit !important;
+  border-radius: inherit !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar:focus-within > #urlbar-background,
+#urlbar[focused="true"] > #urlbar-input-container,
+#urlbar:focus-within > #urlbar-input-container,
+#searchbar:focus-within,
+.searchbar-textbox:focus-within {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  border-color: var(--primary) !important;
+  border-radius: var(--border-outer-radius) !important;
+}
+
+#urlbar[focused="true"]:not([suppress-focus-border]) > #urlbar-background,
+#searchbar:focus-within,
+.searchbar-textbox:focus-within {
+  box-shadow: inset 0 0 0 1px var(--primary) !important;
+}
+
+#urlbar[focused="true"],
+#urlbar:focus-within {
+  --urlbar-box-bgcolor: var(--background3) !important;
+}
+
+#urlbar > .urlbarView,
+#urlbarView,
+.urlbarView {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  color: var(--quaternary) !important;
+  border-color: var(--background3) !important;
+  border-radius: var(--border-outer-radius) !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+.urlbarView-row,
+.urlbarView-row-inner,
+.urlbarView-row:hover,
+.urlbarView-row[selected="true"],
+.urlbarView-row[selected="true"] .urlbarView-row-inner {
+  border-radius: var(--border-inner-radius) !important;
+}
+
+.urlbarView-row:hover,
+.urlbarView-row[selected="true"],
+.urlbarView-row[selected="true"] .urlbarView-row-inner {
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+}
+
+.urlbarView-title,
+.urlbarView-url,
+.urlbarView-action,
+.urlbarView-secondary,
+.urlbarView-row-inner {
+  color: var(--quaternary) !important;
+}
+
+.urlbarView-row:hover .urlbarView-title,
+.urlbarView-row:hover .urlbarView-url,
+.urlbarView-row[selected="true"] .urlbarView-title,
+.urlbarView-row[selected="true"] .urlbarView-url {
+  color: var(--primary) !important;
+}
+
+#urlbarView-results,
+#urlbarView-results > *,
+.urlbarView-body-inner,
+.urlbarView-results,
+.search-one-offs {
+  background-color: var(--background2) !important;
+  color: var(--quaternary) !important;
+  border-color: var(--background3) !important;
+}
+
+#urlbarView-results .urlbarView-row[selected="true"],
+.search-one-offs .searchbar-engine-one-off-item[selected="true"] {
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+}
+
+/* URL/search fields and their autocomplete panel. */
+#urlbar,
+#urlbar-background,
+#searchbar,
+.searchbar-textbox {
+  background-color: var(--background2) !important;
+  color: var(--primary) !important;
+  border-color: var(--background3) !important;
+  border-radius: var(--border-outer-radius) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+#urlbar[focused="true"],
+#urlbar:focus-within,
+#searchbar:focus-within,
+.searchbar-textbox:focus-within {
+  background-color: var(--background3) !important;
+  border-color: var(--primary) !important;
+}
+
+#urlbar-input,
+#searchbar-input,
+.urlbar-input,
+.searchbar-textbox {
+  color: var(--primary) !important;
+  caret-color: var(--primary) !important;
+}
+
+.urlbarView,
+.urlbarView-body-inner,
+.urlbarView-results {
+  background-color: var(--background2) !important;
+  color: var(--quaternary) !important;
+}
+
+.urlbarView-row,
+.urlbarView-row-inner {
+  color: var(--quaternary) !important;
+}
+
+.urlbarView-row[selected="true"],
+.urlbarView-row[selected="true"] .urlbarView-row-inner {
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+}
+
+/* Autocomplete popup frame and rich-list layers. */
+panel#urlbar-results,
+panel#urlbar-results > .panel-arrowcontent,
+#PopupAutoComplete,
+#PopupSearchAutoComplete,
+#PopupAutoComplete > .autocomplete-richlistbox,
+#PopupSearchAutoComplete > .autocomplete-richlistbox,
+#PopupAutoComplete .autocomplete-richlistbox,
+#PopupSearchAutoComplete .autocomplete-richlistbox {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  background-image: none !important;
+  color: var(--quaternary) !important;
+  border: 1px solid var(--background3) !important;
+  border-radius: var(--border-outer-radius) !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+panel#urlbar-results richlistitem,
+#PopupAutoComplete richlistitem,
+#PopupSearchAutoComplete richlistitem,
+.urlbarView-row {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  color: var(--quaternary) !important;
+  border-color: transparent !important;
+  border-radius: var(--border-inner-radius) !important;
+}
+
+panel#urlbar-results richlistitem:hover,
+panel#urlbar-results richlistitem[selected="true"],
+#PopupAutoComplete richlistitem:hover,
+#PopupAutoComplete richlistitem[selected="true"],
+#PopupSearchAutoComplete richlistitem:hover,
+#PopupSearchAutoComplete richlistitem[selected="true"],
+.urlbarView-row:hover,
+.urlbarView-row[selected="true"] {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+}
+
+panel#urlbar-results .autocomplete-richlistitem,
+panel#urlbar-results .autocomplete-richlistitem > *,
+#PopupAutoComplete .autocomplete-richlistitem > *,
+#PopupSearchAutoComplete .autocomplete-richlistitem > * {
+  color: inherit !important;
+  background-color: transparent !important;
+}
+
+/* Native tab colors, retained for compatibility if tabs are shown. */
+#tabbrowser-tabs {
+  --tab-selected-bgcolor: var(--background2) !important;
+  --tab-selected-textcolor: var(--primary) !important;
+  --tab-line-color: var(--primary) !important;
+}
+
+.tabbrowser-tab:not([selected="true"]) .tab-background {
+  background-color: var(--background1) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+  background-color: var(--background2) !important;
+}
+
+.tabbrowser-tab .tab-label {
+  color: var(--quaternary) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-label {
+  color: var(--primary) !important;
+}
+
+#permissions-granted-icon {
+  color: var(--background1) !important;
+}
+
+.sidebar-placesTree {
+  background-color: var(--background2) !important;
+}
+
+#urlbar-background {
+  background-color: var(--background2) !important;
+}
+
+.content-shortcuts {
+  background-color: var(--background2) !important;
+  border-color: var(--primary) !important;
+}
+
+.urlbarView-url {
+  color: var(--primary) !important;
+}
+
+toolbar .toolbarbutton-1 {
+  &:not([disabled]) {
+    &:is([open], [checked])
+      > :is(
+        .toolbarbutton-icon,
+        .toolbarbutton-text,
+        .toolbarbutton-badge-stack
+      ) {
+      fill: var(--background0);
+    }
+  }
+}
+
+.identity-color-blue {
+  --identity-tab-color: var(--blue50) !important;
+  --identity-icon-color: var(--blue50) !important;
+}
+
+.identity-color-turquoise {
+  --identity-tab-color: var(--cyan50) !important;
+  --identity-icon-color: var(--cyan50) !important;
+}
+
+.identity-color-green {
+  --identity-tab-color: var(--green50) !important;
+  --identity-icon-color: var(--green50) !important;
+}
+
+.identity-color-yellow {
+  --identity-tab-color: var(--yellow50) !important;
+  --identity-icon-color: var(--yellow50) !important;
+}
+
+.identity-color-orange {
+  --identity-tab-color: var(--orange50) !important;
+  --identity-icon-color: var(--orange50) !important;
+}
+
+.identity-color-red {
+  --identity-tab-color: var(--red50) !important;
+  --identity-icon-color: var(--red50) !important;
+}
+
+.identity-color-pink {
+  --identity-tab-color: var(--pink50) !important;
+  --identity-icon-color: var(--pink50) !important;
+}
+
+.identity-color-purple {
+  --identity-tab-color: var(--purple50) !important;
+  --identity-icon-color: var(--purple50) !important;
+}
+
+/* Keep the outer URL-bar shell on the normal browser background. */
+#urlbar,
+#urlbar-container {
+  background: var(--background1) !important;
+  background-color: var(--background1) !important;
+  background-image: none !important;
+}
+
+#urlbar-background {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  background-image: none !important;
+  border-color: var(--background3) !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar:focus-within > #urlbar-background {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  border-color: var(--primary) !important;
+}
+
+/* Remove the native white popup frame and normalize every wrapper layer. */
+#urlbar[open] > .urlbarView,
+#urlbar[open] > .urlbarView > *,
+#urlbar[open] > .urlbarView .urlbarView-body-outer,
+#urlbar[open] > .urlbarView .urlbarView-body-inner,
+#urlbar[open] > .urlbarView .urlbarView-results-outer,
+#urlbar[open] > .urlbarView .urlbarView-results,
+panel#urlbar-results,
+panel#urlbar-results > .panel-arrowcontent,
+panel[type="autocomplete-richlistbox"],
+panel[type="autocomplete-richlistbox"] > .panel-arrowcontent,
+#PopupAutoComplete,
+#PopupSearchAutoComplete {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Nova's focused URL-bar surface behind the search-mode switcher. */
+#urlbar[focused],
+#urlbar[open],
+#urlbar[breakout-extend],
+#urlbar[focused] > #urlbar-input-container,
+#urlbar[open] > #urlbar-input-container,
+#urlbar[breakout-extend] > #urlbar-input-container,
+#urlbar[focused] > #urlbar-input-container::before,
+#urlbar[focused] > #urlbar-input-container::after,
+#urlbar[open] > #urlbar-input-container::before,
+#urlbar[open] > #urlbar-input-container::after,
+#urlbar[breakout-extend] > #urlbar-input-container::before,
+#urlbar[breakout-extend] > #urlbar-input-container::after {
+  --urlbar-box-background-color: var(--background3) !important;
+  --urlbar-box-background-color-hover: var(--background3) !important;
+  --urlbar-box-background-color-active: var(--background3) !important;
+  --urlbar-box-background-color-focus: var(--background3) !important;
+  --color-accent-primary: var(--primary) !important;
+  --focus-outline-color: var(--primary) !important;
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  border-color: var(--primary) !important;
+  outline-color: var(--primary) !important;
+  box-shadow: none !important;
+}
+
+/* Final override for the native search-mode toolbar button. */
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher:hover,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher:focus,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher:focus-visible,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher[open] {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-color: transparent !important;
+  border-radius: var(--border-inner-radius) !important;
+  box-shadow: none !important;
+  color: var(--primary) !important;
+  outline: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher > .toolbarbutton-icon,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher > .toolbarbutton-badge-stack,
+#urlbar > #urlbar-input-container > #urlbar-searchmode-switcher > .toolbarbutton-text {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--primary) !important;
+}
+
+#urlbar[open] > .urlbarView,
+panel#urlbar-results,
+#PopupAutoComplete,
+#PopupSearchAutoComplete {
+  border-radius: var(--border-outer-radius) !important;
+}
+
+/* Final focused-state override for the URL bar and its input layer. */
+#urlbar[focused="true"],
+#urlbar:focus-within,
+#urlbar[focused="true"] > #urlbar-input-container,
+#urlbar:focus-within > #urlbar-input-container,
+#urlbar[focused="true"] > #urlbar-input-container > #urlbar-input,
+#urlbar:focus-within > #urlbar-input-container > #urlbar-input {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[focused] > #urlbar-background,
+#urlbar[breakout-extend] > #urlbar-background,
+#urlbar:focus-within > #urlbar-background {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  border-color: var(--primary) !important;
+  box-shadow: inset 0 0 0 1px var(--primary) !important;
+}
+
+#urlbar[focused],
+#urlbar[focused="true"],
+#urlbar[focused] > #urlbar-input-container,
+#urlbar[focused="true"] > #urlbar-input-container,
+#urlbar[focused] > #urlbar-input-container > #urlbar-input,
+#urlbar[focused="true"] > #urlbar-input-container > #urlbar-input {
+  --toolbar-field-focus-background-color: var(--background3) !important;
+  --lwt-toolbar-field-focus-background-color: var(--background3) !important;
+  --urlbar-box-bgcolor: var(--background3) !important;
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  color: var(--primary) !important;
+}
+
+#urlbar-input::selection,
+#urlbar-input[focused]::selection {
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+}
+
+/* Nova's internal search-mode button is button#main-button. */
+.searchmode-switcher #main-button,
+.searchmode-switcher > #main-button,
+button#main-button {
+  --button-background-color-muted: var(--urlbar-box-background-color) !important;
+  --button-background-color-muted-hover: var(--urlbar-box-background-color-hover) !important;
+  --button-background-color-muted-active: var(--urlbar-box-background-color-active) !important;
+  --button-background-color-muted-selected: var(--urlbar-box-background-color-focus) !important;
+  --button-text-color-muted: var(--quaternary) !important;
+  --button-text-color-muted-hover: var(--primary) !important;
+  --button-text-color-muted-active: var(--primary) !important;
+  --button-text-color-muted-selected: var(--primary) !important;
+}
+
+#urlbar[focused] .searchmode-switcher #main-button,
+#urlbar[open] .searchmode-switcher #main-button,
+#urlbar[breakout-extend] .searchmode-switcher #main-button {
+  --button-background-color-muted: var(--urlbar-box-background-color-focus) !important;
+  --button-background-color-muted-hover: var(--urlbar-box-background-color-focus) !important;
+  --button-background-color-muted-active: var(--urlbar-box-background-color-focus) !important;
+  --button-background-color-muted-selected: var(--urlbar-box-background-color-focus) !important;
+  background: var(--urlbar-box-background-color-focus) !important;
+  background-color: var(--urlbar-box-background-color-focus) !important;
+  color: var(--primary) !important;
+}
+
+/* Nova's search-mode switcher is a moz-button and paints from these tokens. */
+.searchmode-switcher,
+#urlbar .searchmode-switcher,
+#urlbar[focused] .searchmode-switcher,
+#urlbar[open] .searchmode-switcher {
+  --button-background-color-muted: var(--background2) !important;
+  --button-background-color-muted-hover: var(--background3) !important;
+  --button-background-color-muted-active: var(--background3) !important;
+  --button-background-color-muted-selected: var(--background3) !important;
+  --urlbar-box-background-color: var(--background2) !important;
+  --urlbar-box-background-color-hover: var(--background3) !important;
+  --urlbar-box-background-color-active: var(--background3) !important;
+  --urlbar-box-background-color-focus: var(--background3) !important;
+  --button-text-color-muted: var(--quaternary) !important;
+  --button-text-color-muted-hover: var(--primary) !important;
+  --button-text-color-muted-active: var(--primary) !important;
+  --button-text-color-muted-selected: var(--primary) !important;
+}
+
+/* Search-engine selector inside the URL bar. */
+#urlbar-searchmode-switcher,
+#urlbar-searchmode-switcher > *,
+#urlbar-searchmode-switcher > .toolbarbutton-icon,
+#urlbar-searchmode-switcher > .toolbarbutton-badge-stack,
+#urlbar-searchmode-switcher::before,
+#urlbar-searchmode-switcher::after,
+#searchbar .searchbar-engine-button,
+.searchbar-engine-button {
+  background: var(--background2) !important;
+  background-color: var(--background2) !important;
+  background-image: none !important;
+  color: var(--quaternary) !important;
+  border-color: transparent !important;
+  border-radius: var(--border-inner-radius) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  appearance: none !important;
+  -moz-appearance: none !important;
+  --button-bgcolor: var(--background2) !important;
+  --button-hover-bgcolor: var(--background3) !important;
+  --button-active-bgcolor: var(--background3) !important;
+}
+
+#urlbar[focused] #urlbar-searchmode-switcher,
+#urlbar[open] #urlbar-searchmode-switcher,
+#urlbar:focus-within #urlbar-searchmode-switcher,
+#urlbar[focused] #urlbar-searchmode-switcher > *,
+#urlbar[open] #urlbar-searchmode-switcher > * {
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+/* Ctrl+L also sets the URL bar's autocomplete-open state. */
+#urlbar[open],
+#urlbar[open] > #urlbar-background,
+#urlbar[open] > #urlbar-input-container,
+#urlbar[open] .urlbar-input-box,
+#urlbar[open] #urlbar-input {
+  --toolbar-field-background-color: var(--background3) !important;
+  --toolbar-field-focus-background-color: var(--background3) !important;
+  --toolbar-field-border-color: var(--primary) !important;
+  --toolbar-field-focus-border-color: var(--primary) !important;
+  --focus-outline-color: var(--primary) !important;
+  background: var(--background3) !important;
+  background-color: var(--background3) !important;
+  background-image: none !important;
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#urlbar[open] > #urlbar-background {
+  box-shadow: inset 0 0 0 1px var(--primary) !important;
+}

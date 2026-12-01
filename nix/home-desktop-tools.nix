@@ -12,5 +12,5 @@ in
     rusty-psn
     _7zip-zstd
     signal-desktop
-    brave
+    librewolf-bin
   ]

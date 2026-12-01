@@ -1179,3 +1179,4 @@ wav
 swapable
 pdf
 tesselator
+librewolf
