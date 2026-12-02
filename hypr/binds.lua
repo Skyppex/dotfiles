@@ -5,8 +5,8 @@ require("dyn").terminal_exec = "wezterm start --always-new-process"
 require("dyn").terminal_class = "org.wezfurlong.wezterm"
 
 if require("utils").hostname() == "tower" then
-	require("dyn").browser_exec = "brave --disable-sessions-crashed-bubble"
-	require("dyn").browser_class = "brave-browser"
+	require("dyn").browser_exec = "librewolf"
+	require("dyn").browser_class = "librewolf"
 else
 	require("dyn").browser_exec = "zen-browser"
 	require("dyn").browser_class = "zen"

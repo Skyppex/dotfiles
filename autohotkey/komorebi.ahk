@@ -29,10 +29,10 @@ Komorebic(cmd) {
 #l::Komorebic("focus right")
 
 #b::{
-    if !WinExist("ahk_exe brave.exe") {
-        Run("brave.exe")
+    if !WinExist("ahk_exe librewolf.exe") {
+        Run("librewolf.exe")
     } else {
-        WinActivate("ahk_exe brave.exe")
+        WinActivate("ahk_exe librewolf.exe")
     }
 }
 
