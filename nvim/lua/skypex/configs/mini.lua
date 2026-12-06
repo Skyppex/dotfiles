@@ -137,6 +137,7 @@ map("n", "<leader>sf", function()
 			"--exclude=/result/**",
 			"--exclude=/vendor/**",
 			"--exclude=.crypt/artifacts/telemetry/**",
+			"--exclude=.gradle/**",
 		},
 	}, {
 		source = {
@@ -168,6 +169,7 @@ map("n", "<leader>sg", function()
 			"!result/**",
 			"!vendor/**",
 			"!.crypt/artifacts/telemetry/**",
+			"!.gradle/**",
 		},
 	})
 end, "grep files")
