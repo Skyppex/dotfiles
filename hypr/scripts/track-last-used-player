@@ -6,6 +6,7 @@ const player_map = [
     [class player];
     [zen firefox]
     [brave-browser brave]
+    [librewolf firefox]
     [firefox firefox]
     [Spotify spotify]
     [spotify spotify]
