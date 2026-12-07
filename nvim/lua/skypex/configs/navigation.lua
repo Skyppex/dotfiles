@@ -1,8 +1,8 @@
 local ss = require("smart-splits")
 
 ss.setup({
-	default_amount = 5,
-	at_edge = "stop",
+	resize = { amount = 5 },
+	move = { at_edge = "stop" },
 })
 
 local map = require("skypex.utils").map
