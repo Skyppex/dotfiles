@@ -10,7 +10,6 @@ wezterm.log_info("Loaded sessionizer")
 local background = require("background")
 local utils = require("utils")
 local colors = require("colors")
-local ss = require("smart-splits")
 local ssh = require("ssh")
 
 local act = wezterm.action
@@ -312,14 +311,21 @@ local config = {
 		},
 		{ key = "z", mods = "LEADER|CTRL", action = "TogglePaneZoomState" },
 		{ key = "n", mods = "SHIFT|CTRL", action = act.ShowLauncher },
-		ss.move("h", "ALT"),
-		ss.move("j", "ALT"),
-		ss.move("k", "ALT"),
-		ss.move("l", "ALT"),
-		ss.resize("h", "SHIFT|ALT"),
-		ss.resize("j", "SHIFT|ALT"),
-		ss.resize("k", "SHIFT|ALT"),
-		ss.resize("l", "SHIFT|ALT"),
+		-- Navigate wezterm panes
+		{ key = "h", mods = "ALT", action = act.ActivatePaneDirection("Left") },
+		{ key = "j", mods = "ALT", action = act.ActivatePaneDirection("Down") },
+		{ key = "k", mods = "ALT", action = act.ActivatePaneDirection("Up") },
+		{ key = "l", mods = "ALT", action = act.ActivatePaneDirection("Right") },
+		-- Resize wezterm panes
+		{ key = "h", mods = "SHIFT|ALT", action = act.AdjustPaneSize({ "Left", 3 }) },
+		{ key = "j", mods = "SHIFT|ALT", action = act.AdjustPaneSize({ "Down", 3 }) },
+		{ key = "k", mods = "SHIFT|ALT", action = act.AdjustPaneSize({ "Up", 3 }) },
+		{ key = "l", mods = "SHIFT|ALT", action = act.AdjustPaneSize({ "Right", 3 }) },
+		-- sending +-?_ to neovim
+		{ key = "+", mods = "CTRL", action = act.SendString("\x1b[43;5u") }, -- C-+
+		{ key = "-", mods = "CTRL", action = act.SendString("\x1b[45;5u") }, -- C--
+		{ key = "?", mods = "CTRL", action = act.SendString("\x1b[63;5u") }, -- C-?
+		{ key = "_", mods = "CTRL", action = act.SendString("\x1b[95;5u") }, -- C-_
 		{
 			key = "h",
 			mods = "LEADER|CTRL",

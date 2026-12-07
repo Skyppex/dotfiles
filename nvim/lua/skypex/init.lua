@@ -1,8 +1,3 @@
--- vim.api.nvim_create_autocmd("User", {
--- 	pattern = "ConfigLoaded",
--- 	callback = function () end
--- })
-
 require("skypex.config")
 require("skypex.remap")
 require("skypex.signcolumn")
@@ -46,12 +41,6 @@ vim.defer_fn(function()
 	require("skypex.configs.lualine")
 	require("skypex.configs.tags")
 	require("skypex.configs.quicker")
-
-	vim.pack.add({
-		"https://github.com/mrjones2014/smart-splits.nvim",
-	}, { confirm = false })
-
-	require("skypex.configs.navigation")
 
 	-- deps
 	vim.pack.add({

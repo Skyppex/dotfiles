@@ -27,6 +27,35 @@ map("n", "n", "nzz")
 map("n", "N", "Nzz")
 map("n", "G", "Gzz")
 
+-- Navigate neovim windows
+map("n", "<c-w><c-h>", "<c-w>h", "Move focus to the left window")
+map("n", "<c-w><c-j>", "<c-w>j", "Move focus to the lower window")
+map("n", "<c-w><c-k>", "<c-w>k", "Move focus to the upper window")
+map("n", "<c-w><c-l>", "<c-w>l", "Move focus to the right window")
+
+-- Resize neovim windows
+local change = 5
+
+map("n", { "<c-w><c-+>", "<c-w>+" }, function()
+	local count = vim.v.count1
+	vim.cmd("vertical resize +" .. (change * count))
+end, "Grow window horizontally")
+
+map("n", { "<c-w><c-->", "<c-w>-" }, function()
+	local count = vim.v.count1
+	vim.cmd("vertical resize -" .. (change * count))
+end, "Shrink window horizontally")
+
+map("n", { "<c-w><c-?>", "<c-w>?" }, function()
+	local count = vim.v.count1
+	vim.cmd("resize +" .. (change * count))
+end, "Grow window vertically")
+
+map("n", { "<c-w><c-_>", "<c-w>_" }, function()
+	local count = vim.v.count1
+	vim.cmd("resize -" .. (change * count))
+end, "Shrink window vertically")
+
 map("x", "<leader>p", '"_dP')
 
 -- Just don't do this apparently
