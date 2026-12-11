@@ -8,7 +8,7 @@ in
     catt
     prismlauncher
     r2modman
-    rpcs3
+    # rpcs3
     rusty-psn
     _7zip-zstd
     signal-desktop
